@@ -18,10 +18,11 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-1. Open the Virtual Lab and select Acceleration Analysis of Grashof Four Bar Mechanism.
-2. Enter the given link lengths and input angle in the Variables section.
-3. Click Play to simulate the mechanism and observe the position, velocity and acceleration diagrams.
-4. Record the angular velocity, angular acceleration and linear acceleration values displayed in the simulation.
+## 1. Open the Virtual Lab and select Acceleration Analysis of Grashof Four Bar Mechanism.
+## 2. Enter the given link lengths and input angle in the Variables section.
+## 3. Click Play to simulate the mechanism and observe the position, velocity and acceleration diagrams.
+## 4. Record the angular velocity, angular acceleration and linear acceleration values displayed in the simulation.
+
 <img width="350" height="393" alt="Screenshot 2026-12-09 185331" src="https://github.com/user-attachments/assets/56fed929-d530-46ae-b07c-ed95c37f435f" />
 
 <img width="982" height="573" alt="Screenshot 2026-12-09 184412" src="https://github.com/user-attachments/assets/7365aa33-5aab-4ee7-8b96-dcbb81f30c33" />
